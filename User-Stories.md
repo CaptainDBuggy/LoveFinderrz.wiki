@@ -28,7 +28,9 @@
 * User can then match or pass on any person they wish in their Admire tab. Matching leads to a match between the two users.
 * This creates a Matches Feed for further interaction.
 * Users will be able to unmatch even after matching with an Admirer.
-* **Currently Users can like multiple posts from one user, which creates multiple "Admires" this is an intentional part of matching that is going to be picked up when adding the "Algorithm" feature at a later date**
+* Currently Users can like multiple posts from one user, which creates multiple "Admires" this is an intentional part of matching that is going to be picked up when adding the "Algorithm" feature at a later date.
+* If a User is unmatched or passed on, they will be allowed to re-admire a User's Post. This is similar to how many dating sites will "recycle" people in your area and in case unmatching was an accident. 
+* To prevent anyone from abusing the admire system. Later Features will include a "Block" system and limit the number of "Admires" a person can use in a 24 hour period. 
 
 # 6. Post Feed
 * Users who have not matched, but would like to see what people in their area are doing will to see a general feed.
