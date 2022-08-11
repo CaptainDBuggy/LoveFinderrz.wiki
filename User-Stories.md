@@ -34,11 +34,11 @@
 * Users who have not matched, but would like to see what people in their area are doing will to see a general feed.
 * Users can Admire another users post. This adds to the posters admires page in the Matching feature.
 
-#7. Messaging
+# 7. Messaging
 * Users that have been matched through the the Admires tab will be able to see their matches and message them in the future.
 * Messaging will be handled with a new table and page.
 
-#8. Algorithm matching
+# 8. Algorithm matching
 * While LoveFinderrz is not heavily influenced by an in-depth algorithm. Users will have a simple questionnaire to fill out to improve matching.
 * Questions will be simple Yes or No and for things that might not be directly obvious.
 * Some questions will be ('Do you smoke cigarettes?', 'Do you enjoy bars', 'Do you enjoy video games')
